@@ -1,0 +1,43 @@
+﻿<Window x:Class="SelfContainedWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SelfContainedWPF"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        
+        <Border Grid.Row="0" 
+                Background="#2C3E50" 
+                Padding="20" 
+                CornerRadius="0,0,10,10">
+            <StackPanel>
+                <TextBlock Text="WPF Self-Contained Application" FontSize="24" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center"/>
+                <TextBlock Text="Собрано в Self-Contained режиме" FontSize="16" Foreground="#ECF0F1" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Border>
+        
+        <ScrollViewer Grid.Row="1" 
+                      VerticalScrollBarVisibility="Auto"
+                      Margin="20">
+            <StackPanel Margin="0,20,0,20">
+                <Border Background="#E8F4FD" BorderBrush="#3498DB" BorderThickness="2" CornerRadius="10" Padding="15" Margin="0,0,0,20">
+                    <StackPanel>
+                        <TextBlock Text="Self-Contained Deployment" FontSize="18" FontWeight="Bold" Foreground="#2980B9" Margin="0,0,0,10"/>
+                        <TextBlock TextWrapping="Wrap" FontSize="14" Foreground="#2C3E50">
+                            Приложение собрано в Self-Contained режиме. Включает в себя все необходимые компоненты .NET 
+                            и не требует установки рантайма на целевой системе.Также содержит в себе все необходимые библиотеки для работоспособности
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+               
+            </StackPanel>
+        </ScrollViewer>
+        
+    </Grid>
+</Window>
